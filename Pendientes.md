@@ -83,7 +83,25 @@ Edvi epndientes
 
 
 
+ esta pasando algo raro:
+  1. cuando inicio sesion de una cuenta parece que no hace bien la primera lectura completa de los datos de esa cuenta porque pareciera que no completa de leer cuota y fechas , o almenos la pagina de inciio no se actualiza automaticamente, verificar , en caso haya riesgo de interrupcion podriamos poner un modal con spinner y con u boton de cancelar de emergencia como se puso en el modal de nueva ceunta cuando entra el proceso de verificacion oath sale ese modal con spinner y no permite tocar otra cosa en la herrameinta
+  2. No se resolvio sobre la fecha de reinicio, esta bien que salga 6 dic asumiendo se usara en el momento pero tengo   una cuenta batidospitayaproyectossistemas@gmail.com donde claude no se ha usado nada y sigue saliendo 31 dic 1969, ya entre y  sali varia veces a esa cuenta y nada se actualiza ese dato , au asi si salen los 2 pin correctaemnte para iniciarlos
+  3. tengo otra cuenta limpia que es batidospitayacamaracentral y igual claude sale 31 dic y gemini 6dic
+4. Los ping ya leen bien cuando hay 2 disponible y cuando ejecuto encontre el siguiente problema, si por defecto tengo en el agy claude como modelo entonecs al hacer ping me consume claude correctamente , pero cuando hago ping a gemini me vuelve a consumir claude y me doy cuenta porque me consume otra vez casi 2% del puing sobre claude, lo bueno es que sigue saliendo aun disponible para hacer ping el de gemini a pesar que le di a hacer ping en gemini pero como no consumio nada sigue saliendo, revisando elhistorial de chats de agy efectivmaente todos los ping se mandan al modelo que tengo en uso , no hace cambio de modelo , se tendria que almacenar los modelos en algun lado porque tambien hay que tener en cuenta que estos cambian constantemente
+   Switch Model
 
+  Search:
+          ────────────────────
+
+  Gemini 4 Hydrogen
+  Gemini 3.8 Flash
+> Claude Sonnet 4.6 (Thinking) (current)
+  Claude Opus 4.6 (Thinking)
+  GPT-OSS 120B (Medium)
+  Gemini 4 Carbon
+  Gemini 4 Argon
+  Gemini 4 Neon
+1. Cuando ejecuto un ping y cambio de pestana parece que el proceso se detiene y no termina de ejcutrase, eso deberia de seguir trbajando hasta acabar su proceso completo o en todo caso poner un modal con spinner como el de crear cuenta que bloquee la herrameinta con un boton cancelar de emergencia asi evitamos que se interrumpa
 
 
 
