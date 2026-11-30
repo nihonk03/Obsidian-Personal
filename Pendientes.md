@@ -77,20 +77,13 @@ Edvi epndientes
 - Pruebas de cambio de peurtos para los 2 DVR Altamira
 - Lista de archivos que aun usan Operaioes.operativo
 
-152.231.34.15
 
 
 
 
 
- esta pasando algo raro:
-
-  1. No se resolvio sobre la fecha de reinicio, esta bien que salga 6 dic asumiendo se usara en el momento pero tengo   una cuenta batidospitayaproyectossistemas@gmail.com donde claude no se ha usado nada y sigue saliendo 31 dic 1969, ya entre y  sali varia veces a esa cuenta y nada se actualiza ese dato , au asi si salen los 2 pin correctaemnte para iniciarlos
 
 
-
-
-Todo funcionando bien, solo un ultimo ajuste, cuando se hace un ping esa linea se iba hasta arriba   en la lista con un mesanje esperando actualizacion de cuota y un contador de segundos, eso se reemplazo con el modal asi que ya no deberia salir pero verifica bien si no rompera nada quitarlo u ocultarlo
 
 
 
