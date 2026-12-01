@@ -17,3 +17,27 @@ Bienido al sistema POS  / de Asistencia
 16. Fila de faltante de caja total , nuevo deducible SUMA DE NEGATIVOS 
 17. Mostrar historial de facturas en primer conteo 
 18. tag de Comentario requerido junto a estado 
+19. elimianr caja de conteo de denominacion de cierre
+20. Firma de lider y anitaciones 
+21. Nueva caja de generales : hisotiral de facturas, historial aligeramientos, 
+
+Moer boton de informacion al encabezado
+# Nueva Factura de Compra
+1. Origen a tipo de pago
+2. registro inline
+3. Fto de qr para fotos
+4. foto en datos de la facutra de factura
+5. boton cancelar 
+6. Mostrar nro de factura (id)  suc+numeracion
+7. Nota del tipo de pago (de donde se ahra el pago y la implicancia)
+
+# Aligerameinto
+1. No mostrar historial de aligerameintos
+2. pedir clave cajero y clave de lider (supervisor, auditori, gerencia, contabilidad)
+3. Sin imprimible  
+
+# Mermas
+1. Formulario de deduccion de mermas a colaboradores
+
+
+pedido diario y despacho junto
