@@ -78,7 +78,9 @@ Edvi epndientes
 - Lista de archivos que aun usan Operaioes.operativo
 
 
-
+$headers = @{ "X-Murmullo-Key" = "ea6f91ddf80b5de759d73e4cd1969bd966ed33257451e7fba7e1381e2eb3485e"; "Content-Type" = "application/json" }
+$body = '{"titulo":"Prueba Browser Fase 5","descripcion":"Test manual"}'
+Invoke-RestMethod -Method Post -Uri "https://murmullo.gotealoayza.com/api/sessions" -Headers $headers -Body $body
 
 
 
