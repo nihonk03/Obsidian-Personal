@@ -41,3 +41,6 @@ Moer boton de informacion al encabezado
 
 
 pedido diario y despacho junto
+
+10.12 luberarcion final 
+15.12 ultima reunion
