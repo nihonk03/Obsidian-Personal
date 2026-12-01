@@ -82,12 +82,6 @@ Edvi epndientes
 
 
 
-C:\Users\User\Desktop\Sistema\PitayaWeb\ResumenReunionesIA  
-Vamos a dividir este proyecto que es un servicio para tener un servicio intdependiente de trasncripcion de audio y otro
-
-
-
-
 
 
 
