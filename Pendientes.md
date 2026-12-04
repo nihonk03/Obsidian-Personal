@@ -71,12 +71,12 @@ instalar servicio propio de convertir voz a texto
 
 
 Edvi epndientes
-- Prueba foto de voucher depositos 
-- Modificar descargable de marcaciones_nuevo (Descargar Marcaciones Excel) con columnas de version anterior
-- Cmabio de turno de Leon manual
-- Pruebas de cambio de peurtos para los 2 DVR Altamira
 - Lista de archivos que aun usan Operaioes.operativo
 - Caso membresias cambiar ventas cruzadas a membresia nueva 
+
+
+
+- Revisar Regresa archivos de ver marcaciones nuevo 
 
 
 
