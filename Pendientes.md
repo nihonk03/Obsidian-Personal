@@ -73,6 +73,7 @@ instalar servicio propio de convertir voz a texto
 Edvi epndientes
 - Lista de archivos que aun usan Operaioes.operativo
 - Caso membresias cambiar ventas cruzadas a membresia nueva 
+- Completar menu productos
 
 
 
