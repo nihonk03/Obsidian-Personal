@@ -9,13 +9,9 @@ David
 6. no mapea producto despacho de presentacion_producto para costo en el caso de la naranja entera 
 7. Claudia, puedes investigar con miguel porque hay 2 OC con la misma numeracion 6837
 
-Edvi
-1. Modificacion de factura a como esta en contabilidad
 
 Miguel
-1. Migracion de orden de compra  y facturas a erp
-2. Convertir a eretail ferreterias
-3. Estandarizacion de herramientas
+1. Estandarizacion de herramientas
 
  
 Facturacion de bolonia hecho mal 
@@ -32,25 +28,12 @@ MIguel
 - Listado de acceso a operaciones a katehrine
 
 
-
 - incluir vasos en conteo ciclico
 
 
 
 
-
-migracion Orden de comrpa y compra
-
-
-
 Nuevo número para Whatsapp Api: 76453067
-
-
-pos.batidospitaya.com/modulos/pos/facturas_nueva.php  
-  
-Vamos a restructurar los menus a un nuevo nivel con las siguientes consideraciones
-
-1. EL catalogo se guarda en catalogo_menu_pos donde cada item se enlaza a un sbgrupo y grupo mayor
 
 
 
@@ -83,20 +66,6 @@ Edvi epndientes
 
 
 
-
-
-#### Caribeño
-
-#### Chavalo
-
-#### Curioso
-#### Detox especial
-
-#### Detox
-
-#### Tropical
-
-#### Poneloya
 
 
 
