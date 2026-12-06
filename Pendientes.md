@@ -12,8 +12,10 @@ David
 
 Miguel
 1. Estandarizacion de herramientas
-2. guardar token ia por cuenta
-3. detectar 
+2. Ai Keyault
+	2. guardar token ia por cuenta
+	3. detectar veriicacion de aouth con cuentas logueadas
+	4. proceso completo de codex
 
  
 Facturacion de bolonia hecho mal 
