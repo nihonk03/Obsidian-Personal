@@ -12,10 +12,7 @@ David
 
 Miguel
 1. Estandarizacion de herramientas
-2. Ai Keyault
-	2. guardar token ia por cuenta
-	3. detectar veriicacion de aouth con cuentas logueadas
-	4. proceso completo de codex
+2. Ai Keyault proceso completo de codex
 
  
 Facturacion de bolonia hecho mal 
@@ -67,16 +64,5 @@ Edvi epndientes
 
 
 - Revisar Regresa archivos de ver marcaciones nuevo 
-
-
-
-
-
-
-
-
-
-
-
 
 
