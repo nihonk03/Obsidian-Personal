@@ -13,9 +13,8 @@ David
 Miguel
 1. Estandarizacion de herramientas
 2. Ai Keyault
-	2. guardar token ia por cuenta
-	3. detectar veriicacion de aouth con cuentas logueadas
-	4. proceso completo de codex
+	2. guardar apikey  ia por cuenta
+	3. proceso completo de codex
 
  
 Facturacion de bolonia hecho mal 
@@ -69,69 +68,3 @@ Edvi epndientes
 - Revisar Regresa archivos de ver marcaciones nuevo 
 
 
-
-
-$apiKey = Read-Host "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"
-
-
-$secure = Read-Host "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" -AsSecureString
-$apiKey = [Runtime.InteropServices.Marshal]::PtrToStringAuto(
-    [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure))
-
-$headers = @{
-    "Authorization" = "Bearer $apiKey"
-    "Content-Type"  = "application/json"
-}
-
-$models = (Invoke-RestMethod -Uri "https://api.groq.com/openai/v1/models" -Headers $headers).data |
-    Where-Object { $_.id -notmatch "whisper|tts|guard|orpheus|embed" } |
-    Select-Object -ExpandProperty id
-
-Write-Host "Modelos de chat disponibles:" -ForegroundColor Cyan
-$models | ForEach-Object { "  - $_" }
-
-foreach ($m in $models) {
-    $body = @{
-        model      = $m
-        messages   = @(@{ role = "user"; content = "Hola" })
-        max_tokens = 5
-    } | ConvertTo-Json -Depth 5
-
-    try {
-        $r = Invoke-WebRequest -Uri "https://api.groq.com/openai/v1/chat/completions" -Method Post -Headers $headers -Body $body -UseBasicParsing
-
-        Write-Host ""
-        Write-Host "Funciona con el modelo: $m (HTTP $($r.StatusCode))" -ForegroundColor Green
-        Write-Host "--- Limites de uso ---"
-        $r.Headers.GetEnumerator() |
-            Where-Object { $_.Key -like "x-ratelimit*" -or $_.Key -eq "retry-after" } |
-            Sort-Object Key |
-            ForEach-Object { "{0,-35} {1}" -f $_.Key, ($_.Value -join "") }
-        break
-    }
-    catch {
-        $code = $_.Exception.Response.StatusCode.value__
-        Write-Host "X $m -> HTTP $code : $($_.ErrorDetails.Message)" -ForegroundColor Yellow
-        if ($code -eq 429) {
-            Write-Host "Limite alcanzado. Espera: $($_.Exception.Response.Headers['retry-after']) s" -ForegroundColor Red
-            break
-        }
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-$secure = Read-Host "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" -AsSecureString
-$apiKey = [Runtime.InteropServices.Marshal]::PtrToStringAuto(
-    [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure))
-
-# Verificación rápida sin mostrar la key
-"Longitud: $($apiKey.Length)  |  Empieza con: $($apiKey.Substring(0,4))"
