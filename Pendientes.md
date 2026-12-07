@@ -85,3 +85,6 @@ Edvi epndientes
 
 
 
+Quiero migrar las herramientas de wsp del vps a otro vps para no saturar mucho el actual y aprvechar estos vps mucho mas baratos de [https://billing.dedirock.com/](https://billing.dedirock.com/) , en coparacion yo pago 12 dol mensual por lo que vive en el vps  
+  
+peudes conectarte via ssh-vcp al vps y el monitorio vive en
