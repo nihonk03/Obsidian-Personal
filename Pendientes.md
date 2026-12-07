@@ -12,9 +12,7 @@ David
 
 Miguel
 1. Estandarizacion de herramientas
-2. Ai Keyault
-	2. guardar apikey  ia por cuenta
-	3. proceso completo de codex
+2. Ai Keyault proceso completo de codex
 
  
 Facturacion de bolonia hecho mal 
