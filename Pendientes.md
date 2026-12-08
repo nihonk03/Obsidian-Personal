@@ -27,6 +27,7 @@ Despacho hacia centor de costos y no locales
 MIguel
 - Comandas de tripleberry y limonada con calala al seleccionar normal de azúcar indica agregar 4 1/2 onz de azúcar
 - Listado de acceso a operaciones a katehrine
+- Cambiar destino de despacho a ceco
 
 
 - incluir vasos en conteo ciclico
