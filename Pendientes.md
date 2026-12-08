@@ -66,4 +66,4 @@ Edvi epndientes
 
 - Revisar Regresa archivos de ver marcaciones nuevo 
 
-4 5 
+4 5 7 9 10 
