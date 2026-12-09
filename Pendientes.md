@@ -33,8 +33,6 @@ MIguel
 - incluir vasos en conteo ciclico
 
 
-
-
 Nuevo número para Whatsapp Api: 76453067
 
 
@@ -50,9 +48,6 @@ batidospitaya.com: ##### Ya somos mas de 5mil miembros!! por contador dinamico r
 - desde panel de edicion pitaya.com
 
 
-Claude
-procedimiento de aprtura y cirerre de turno
-instalar servicio propio de convertir voz a texto 
 
 
 Edvi epndientes
