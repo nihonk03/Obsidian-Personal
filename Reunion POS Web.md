@@ -151,24 +151,4 @@ Imprimible de cierre
 
 
 
-
-### Cambios realizados
-
-1. **Historial de menús agrupado por Tipo de cliente y Tienda** ([menus.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/menus.php), [menus_obtener.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_obtener.php))
-   - Los menús se muestran agrupados en tarjetas por **Tipo de cliente** (con su logo y conteo) y subagrupados internamente por **Tienda / grupo de tiendas** (por ejemplo, `Todas las tiendas`, `Altamira, León, Ticuantepe`, `Estelí`, `Ferias`, `Unica`).
-   - Se agregaron filtros por Tipo de cliente, Tienda/Sucursal y búsqueda por texto, junto con accesos directos para crear menús prellenados con el tipo y tiendas del grupo.
-   - Se corrigió el conteo de ítems vigentes en [menus_obtener.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_obtener.php) para contar ítems únicos por período vigente en lugar de sumarlos entre sucursales, mostrando además el estado (`Vigente`, `Programado`, `Histórico`) y la cantidad de períodos registrados.
-
-2. **Datos generales editables y herencia predefinida por menú** ([menu_form.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/menu_form.php), [menus_guardar.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_guardar.php))
-   - En la sección **Datos generales del menú** ahora se muestran y editan directamente **Tipo de cliente** (`#menuTipoCliente`) y **Tiendas / Sucursales aplicables** (`#chkTodasTiendas` y selector de sucursales con filtro).
-   - Al guardar ([menus_guardar.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_guardar.php)), ese Tipo de cliente y esas Tiendas se aplican de forma uniforme a todas las columnas de precio en `pos_menu_precios` (una fila por sucursal seleccionada, o `cod_sucursal = NULL` cuando aplica a todas las tiendas).
-   - Cualquier nueva columna de precio o importación desde otro menú hereda automáticamente el Tipo de cliente y las Tiendas definidas en Datos generales.
-
-3. **Columnas históricas sobre todo el catálogo vigente** ([menu_form.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/menu_form.php), [menus.css](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/css/menus.css))
-   - La matriz siempre muestra completo el catálogo vigente (`catalogo_menu_pos` activo excluyendo Membresías), con barra de búsqueda por ítem, filtro por grupo y filtro rápido de ítems con/sin precio.
-   - Cada columna representa un período histórico de precios (`fecha_desde` → `fecha_hasta`) ordenado cronológicamente, con estado (`Histórico`, `Vigente`, `Programado` o alerta de `Traslape fechas`), edición de fechas, indicador visual de variación (`▲`/`▼`) respecto al período anterior y opción al crear un nuevo cambio de precio para copiar los precios vigentes y cerrar la vigencia de la columna abierta anterior un día antes.
-   - Se actualizó también la importación de precios en [menus_obtener.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_obtener.php) para elegir cualquier menú existente como origen (corrigiendo el filtro previo que buscaba `id_tipo_cliente IS NULL`).
-
-### Verificación
-- Se validó sintaxis PHP con `C:\php\php.exe -l` sin errores en [menus.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/menus.php), [menu_form.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/menu_form.php), [menus_obtener.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_obtener.php) y [menus_guardar.php](file:///c:/Users/migue/Desktop/Sistema/Pitaya%20Web/VisualCode/erp.batidospitaya.com/modulos/POS/ajax/menus_guardar.php).
-- La verificación funcional interactiva en navegador queda pendiente de prueba en tu entorno local/servidor una vez desplegado.
+[https://mejorprecionica.com/buscar/?q=silla+escritorio&strict=1](https://mejorprecionica.com/buscar/?q=silla+escritorio&strict=1) En esta pagina muestra productos de muchos retails en nicaragua, nos e con que palabra buscar lo que necesito es una silla ergonomica pero profesional no se si encuentro mejores opciones como silla de escritorio o como silla gamer, puedes entrar y buscar opciones, analizar costo y sacarme la mejor opcion prorizando calidad
