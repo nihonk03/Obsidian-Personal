@@ -151,4 +151,3 @@ Imprimible de cierre
 
 
 
-[https://mejorprecionica.com/buscar/?q=silla+escritorio&strict=1](https://mejorprecionica.com/buscar/?q=silla+escritorio&strict=1) En esta pagina muestra productos de muchos retails en nicaragua, nos e con que palabra buscar lo que necesito es una silla ergonomica pero profesional no se si encuentro mejores opciones como silla de escritorio o como silla gamer, puedes entrar y buscar opciones, analizar costo y sacarme la mejor opcion prorizando calidad
