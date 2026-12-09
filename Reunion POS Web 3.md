@@ -1,25 +1,25 @@
 Bienido al sistema POS  / de Asistencia
-1. Eliminar imprimible de caja incial
-2. Bloquear caja incial con discrepancias
-3. Mensaje de bienvenida posterior a ingreso de clave en login nombre apellido 
-4. huella en piloto 
-5. # Historial de Ventas cambiar a  Sistema de Faturacion , facturacuin en menu lateral
-6. caja para menus, tinedda y pedidosya
-7. Habilitar Inicio 
-8. cambiar cerrar sesion por bloquear con modal con candado
-9. Cancelar en primer conteo 
-10. Boton de facturacion en segundo conteo en adelante 
-11. caache de primer conteo latente hasta pasar a segundo conteo 
-12. regresar nombres a conteo fisico y sistema y orden de modalidaddes 
-13. Habilitar cambio POS efectivo
-14. eliminar "  Comentario requerido (concepto que no cuadra)"
-15. cambiar  Comentario para Cupones (obligatorio): por  motivo de diferencia para Cupones (obligatorio):
-16. Fila de faltante de caja total , nuevo deducible SUMA DE NEGATIVOS 
-17. Mostrar historial de facturas en primer conteo 
-18. tag de Comentario requerido junto a estado 
-19. elimianr caja de conteo de denominacion de cierre
-20. Firma de lider y anitaciones 
-21. Nueva caja de generales : hisotiral de facturas, historial aligeramientos, 
+- [x] 1. Eliminar imprimible de caja incial
+1. Bloquear caja incial con discrepancias
+2. Mensaje de bienvenida posterior a ingreso de clave en login nombre apellido 
+3. huella en piloto 
+4. # Historial de Ventas cambiar a  Sistema de Faturacion , facturacuin en menu lateral
+5. caja para menus, tinedda y pedidosya
+6. Habilitar Inicio 
+7. cambiar cerrar sesion por bloquear con modal con candado
+8. Cancelar en primer conteo 
+9. Boton de facturacion en segundo conteo en adelante 
+10. caache de primer conteo latente hasta pasar a segundo conteo 
+11. regresar nombres a conteo fisico y sistema y orden de modalidaddes 
+12. Habilitar cambio POS efectivo
+13. eliminar "  Comentario requerido (concepto que no cuadra)"
+14. cambiar  Comentario para Cupones (obligatorio): por  motivo de diferencia para Cupones (obligatorio):
+15. Fila de faltante de caja total , nuevo deducible SUMA DE NEGATIVOS 
+16. Mostrar historial de facturas en primer conteo 
+17. tag de Comentario requerido junto a estado 
+18. elimianr caja de conteo de denominacion de cierre
+19. Firma de lider y anitaciones 
+20. Nueva caja de generales : hisotiral de facturas, historial aligeramientos, 
 
 Moer boton de informacion al encabezado
 # Nueva Factura de Compra
