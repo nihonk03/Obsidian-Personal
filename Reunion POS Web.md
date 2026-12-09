@@ -18,9 +18,9 @@ Combos
 - ERP: activo/inactivo cambiar por fecha desde y hasta
 
 Menu
-- Titulo de menu con color por itpo de cliente 
-- Mostrar menu  por nombre real del menu y color de fondo tipo cliente
-- Agregar dato de orden de grupo en menu numerico
+- [x] Titulo de menu con color por itpo de cliente 
+- [x]  Mostrar menu  por nombre real del menu y color de fondo tipo cliente
+- [x]  Agregar dato de orden de grupo en menu numerico
 
 Modulo de personalizacion de producto
 - Elimianr subtitulo de nombre de producto repetitivo
