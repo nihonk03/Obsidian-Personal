@@ -23,9 +23,9 @@ Menu
 - [x]  Agregar dato de orden de grupo en menu numerico
 
 Modulo de personalizacion de producto
-- Elimianr subtitulo de nombre de producto repetitivo
-- "sin cambio" a cmabiar a cambio
-- una vez eelgido un producto de cambio mostrar  icono de flechas y reslatado nombre del cambio 
+- [x] Elimianr subtitulo de nombre de producto repetitivo
+- [x] "sin cambio" a cmabiar a cambio
+- [x] una vez eelgido un producto de cambio mostrar  icono de flechas y reslatado nombre del cambio 
 - estandarizar nombre de ingrdientes con contenido
 - mantener eliminacion de ingredientes
 - Extras ordenado por alfabetico y no por precio
