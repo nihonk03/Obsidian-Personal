@@ -63,6 +63,7 @@ Panel de Pago:
 - cambiar lupa por vlaidar
 - lotes de mmebresias eistente pra limites
 - reducir url de preformulario
+- 
 - quitar analizar cn IA
 - Toca para tomar foto de cedul
 - ##### Completa tu perfil cLUB piTAYA
