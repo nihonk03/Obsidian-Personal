@@ -10,7 +10,7 @@ procedimiento de cambio de Ingredientes de receta
 1. validacion por precio las opciones menor o igual precio + cambio 1 x 1 unidades   
 
 Promociones:
-- Lista de promociones muestra check para aplicables y visualemnte no sobresaliente
+- [x] Lista de promociones muestra check para aplicables y visualemnte no sobresaliente
 
 Combos
 - Personalizacion de combo facturado mostrar elecciones de combo par apoder cambiar
