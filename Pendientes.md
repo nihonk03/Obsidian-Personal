@@ -57,6 +57,7 @@ Edvi epndientes
 - Busqueda de colaborador asignado a lider de respaldo en el formulario de audotiria para deduccion
 - Subir cuenta/subcuenta productos maestro 
 - Cambios Historial Cierres propuestas Bellfort
+- Inventario de equipos y asignaciones
 
 
 
