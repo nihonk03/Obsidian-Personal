@@ -3,12 +3,13 @@
 3. Registro 29/11
 4. Sistema para solicitud de productos 01.12
 5. Tipos despacho
-	- Regular: despacho programado (producto con calculo + producto  )
+	- regular: despacho programado (producto con calculo + producto  ) CUENTA : INSUMOS 
 	- titulos para nueva herramienta
+	- recuerrente : CUENTA: MATERIALES IDNIRECTOS / RECURENTE: si
+	- No Recurrente: CUENTA: MATERIALE INDIRECTOS / RECURRENTE: NO
 
 
-receta a presetnacion
-
+- [x] receta a presetnacion, se cambio a cntenido
 botones de pedido ventanas recurrentes y no recurrentes  y adicionales para cds
 
 
