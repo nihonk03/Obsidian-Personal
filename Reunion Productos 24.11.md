@@ -17,7 +17,3 @@ Despacho siempre agendado proximo despacho porvenir
 
 
 
-1. cambiemos el icono en el fab de No recurrentes a uno que relflejo mejor el termino
-2. Vamos a agregar en el fab un nuevo boton que redirija a [https://erp.batidospitaya.com/modulos/productos/pronostico_abastecimiento.php](https://erp.batidospitaya.com/modulos/productos/pronostico_abastecimiento.php) COmo Nuevo Despacho Insumos
-3. EN la pagina detalle_despacho si hay una cantidad 0 en la cantidad solicitada durante la creacion resltemoslo con marco rojo
-4. En la caja de datos generales sale Estado: NUEVO , debe alinearse a los otros campos que se meustran con salto de linea osea arriba estado y abajo el texto
