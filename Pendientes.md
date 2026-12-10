@@ -54,8 +54,9 @@ Edvi epndientes
 - Lista de archivos que aun usan Operaioes.operativo
 - Caso membresias cambiar ventas cruzadas a membresia nueva 
 - Completar menu productos
-- SUbir actualizacion de access 
 - Busqueda de colaborador asignado a lider de respaldo en el formulario de audotiria para deduccion
+- Subir cuenta/subcuenta productos maestro 
+- Cambios Historial Cierres propuestas Bellfort
 
 
 
