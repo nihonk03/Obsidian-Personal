@@ -58,6 +58,7 @@ Edvi epndientes
 - Subir cuenta/subcuenta productos maestro 
 - Cambios Historial Cierres propuestas Bellfort
 - Inventario de equipos y asignaciones
+- Validar pedidos con item descunet especial si nacen de cupones
 
 
 
