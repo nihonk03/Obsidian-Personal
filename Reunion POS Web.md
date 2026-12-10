@@ -26,9 +26,9 @@ Modulo de personalizacion de producto
 - [x] Elimianr subtitulo de nombre de producto repetitivo
 - [x] "sin cambio" a cmabiar a cambio
 - [x] una vez eelgido un producto de cambio mostrar  icono de flechas y reslatado nombre del cambio 
-- estandarizar nombre de ingrdientes con contenido
-- mantener eliminacion de ingredientes
-- Extras ordenado por alfabetico y no por precio
+- [x] estandarizar nombre de ingrdientes con contenido
+- [x] mantener eliminacion de ingredientes
+- [x] Extras ordenado por alfabetico y no por precio
 - cambiar saborizantes por nuevo nombre de grupo 
 - Revisar nuevos precios de extras a plantear
 
