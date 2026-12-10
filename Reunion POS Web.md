@@ -14,7 +14,7 @@ Promociones:
 
 Combos
 - Personalizacion de combo facturado mostrar elecciones de combo par apoder cambiar
-- ERP: Mostrar lista de cmbos inactivos  
+- [x] ERP: Mostrar lista de cmbos inactivos  
 - ERP: activo/inactivo cambiar por fecha desde y hasta
 
 Menu
