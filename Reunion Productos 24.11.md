@@ -13,3 +13,5 @@ botones de pedido ventanas recurrentes y no recurrentes  y adicionales para cds
 
 
 Despacho recurrente  insumos recurrente + no recurrentes 
+
+Despacho siempre agendado proximo despacho porvenir 
