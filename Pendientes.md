@@ -62,3 +62,4 @@ Edvi epndientes
 
 - Revisar Regresa archivos de ver marcaciones nuevo 
 
+envio automatico cupleanos, nueva columna foto , veriicar si se chanca palntilla de mensaje con push
