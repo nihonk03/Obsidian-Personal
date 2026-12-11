@@ -59,10 +59,10 @@ Panel de Pago:
 
 
 ## Ventana de modal de club##
-- codigo de pais
-- cambiar lupa por vlaidar
-- lotes de mmebresias eistente pra limites
-- reducir url de preformulario
+- [x] codigo de pais
+- [x] cambiar lupa por vlaidar
+- [x] lotes de mmebresias eistente pra limites
+- [x] reducir url de preformulario
 - 
 - quitar analizar cn IA
 - Toca para tomar foto de cedul
