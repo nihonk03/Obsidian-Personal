@@ -25,6 +25,13 @@ continuidad con QR de factura y de comprobantes
 Foto de factura boton no renderizado
 Pestana de pro producto OC 
 Tipo de pago de pago 
+factura con contacto y cuenta bancaria 
+mostrar fecha de recepcion en factura 
+Calculo de fecha de vencimineto en funcion de fecha de recpion 
+
+Hbailitar fecha ay hora para solicitud de pago 
+nivel de urgencia
+registro de pago en 2 etapas, solicitud + pago completo
 
 
                ANalsita + cds     almacen
