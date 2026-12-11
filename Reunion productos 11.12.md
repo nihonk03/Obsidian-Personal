@@ -9,6 +9,7 @@ Con fecha de entrega pasada revisar
 Indicador Pedidos Abandonados  En_validacion + Preparado + solicitado (<hoy)
 Inicador Pedidos Adiconales  sio sucursales=1
 categoria operartivo/adminsitrativo en prouctos
+columna de aplica a cds o tiendas 
 
 Fecha Lista Final
 Fecha Congiuracion de despachos
