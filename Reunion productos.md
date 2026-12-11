@@ -7,3 +7,4 @@ Nueva modalidad de drutas frescas , cambiar solitante a tienda que genera la sol
 
 Con fecha de entrega pasada revisar
 Indicador Pedidos Abandonados  En_validacion + Preparado + solicitado (<hoy)
+Inicador Pedidos Adiconales 
