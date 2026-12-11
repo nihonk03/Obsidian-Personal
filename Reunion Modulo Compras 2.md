@@ -28,5 +28,6 @@ Vamos a hacer los cambios visuales de la orden de compra tanto creado como en cr
    una caja a too lo ancho de datos generales donde ira la moneda de la OC , notas internas, notas al provvedor, fecha de emision y fecha planidficada de entrega (verifica si no queda ningun dato acyual en l aire)
 3. Las demas cajas hacia abajo se mantienen
    Dentro de la caja de productos si no hay notas de un proeducto no se muestra esa linea par ano saturar mucho la altura 
+4. Limitar la cantidad de decimales a 2 en todas las numeros
    
    
